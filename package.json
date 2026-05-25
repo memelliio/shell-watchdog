@@ -1,0 +1,13 @@
+{
+  "name": "memelli-shell-watchdog",
+  "version": "1.0.0",
+  "description": "Separate Railway service that monitors the main memelli shell and triggers recycle/panic on pool deadlock.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
